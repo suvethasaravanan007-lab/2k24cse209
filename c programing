@@ -1,0 +1,820 @@
+1.  GREATER THAN 20
+ #include<stdio.h>
+int main(){
+    int n;
+    scanf("%d",&n);
+    if(n>=20)
+      printf("number is grater than 20");
+    else
+      printf("number is less than 20");
+}
+
+2.POSITIVE OR NEGATOIVE
+
+#include<stdio.h>
+int main(){
+    int n;
+    scanf("%d",&n);
+    if(n>0)
+      printf("positive");
+    else if(n<0)
+      printf("negative");
+    else
+      printf("number is zero")
+}
+
+3.  PRINT 50 EVEN NUMBERS
+#include<stdio.h>
+int main(){
+    int i;
+    for(i=2;i<=50; i+= 2){
+        
+        printf("%d",i);
+    }
+}
+
+     GREEK.ORG
+4. SUM OF DIGITS
+int sumOfDigits(int n){
+int sum=0;
+while(n>0){
+sum += n%10;
+n=n/10;
+}
+return sum;
+}
+
+5. LEAP YEAR OR NOT
+int checkYear(int n) {
+    // code here
+    int year;
+    {
+    if ((n % 400 == 0) || (n % 4 == 0 && n % 100 != 0))
+       return 1;
+    else
+       return 0;
+    }
+}
+6.palindrom
+bool isPalindrome(int n) {
+    // code here
+    int rev=0;
+    int temp=n;     
+    while(n>0){
+    rev=rev*10+(n%10);
+    n=n/10;
+    }
+    if(temp==rev)
+      return 1;
+    else
+      return 0;
+}
+
+7. prime number or not
+
+bool isPrime(int n) {
+    int i;
+
+    if (n <= 1)
+        return 0;
+
+    for (i = 2; i <= n / 2; i++) {
+        if (n % i == 0)
+            return 0;   
+    }
+
+    return 1;  
+}
+
+8.  Armstrong or not
+#include <stdio.h>
+
+int main() {
+    int n,r;
+    int temp=n;
+    int sum=0;
+    scanf("%d",&n);
+      while(n<=0){
+        r=n%10;
+        sum+=sum+r*r*r;
+        n=n/10;
+    }
+    if(sum==temp)
+       printf("armstrong");
+    else
+       printf("not a armstrong");
+}       
+
+9.perfect square or not
+#include <stdio.h>
+#include <math.h>
+
+int main() {
+    int n;
+    scanf("%d", &n);
+
+    int root = sqrt(n);
+
+    if (root * root == n)
+        printf("Perfect Square");
+    else
+        printf("Not a Perfect Square");
+
+    return 0;
+}
+10.add the digits
+int addDigits(int num) {
+   while(num>=10){
+    int sum=0;
+    while(num>0){
+        sum+=num%10;
+        num%=10;
+    }
+    num=sum;
+   }
+   return num;
+11.fibonacci series
+#include<stdio.h>
+
+int main()
+{
+    int n, a = 0, b = 1, c, i;
+
+    printf("Enter number of terms: ");
+    scanf("%d",&n);
+
+   
+
+    for(i = 1; i <= n; i++)
+    {
+        printf("%d ", a);
+        c = a + b;
+        a = b;
+        b = c;
+    }
+
+
+    return 0;
+}
+12.switch case
+#include<stdio.h>
+
+int main()
+{
+    int day;
+
+    printf("Enter day number (1-7): ");
+    scanf("%d", &day);
+
+    switch(day)
+    {
+        case 1:
+            printf("Monday");
+            break;
+        case 2:
+            printf("Tuesday");
+            break;
+        case 3:
+            printf("Wednesday");
+            break;
+        case 4:
+            printf("Thursday");
+            break;
+        case 5:
+            printf("Friday");
+            break;
+        case 6:
+            printf("Saturday");
+            break;
+        case 7:
+            printf("Sunday");
+            break;
+        default:
+            printf("Invalid day");
+    }
+
+    return 0;
+}
+13.
+#include<stdio.h>
+
+int main()
+{
+    int n, a = 0, b = 1, c, i;
+
+    printf("Enter number of terms: ");
+    scanf("%d",&n);
+    for(i = 1; i <= n; i++)
+    {
+        printf("%d ", a);
+        c = a + b;
+        a = b;
+        b = c;
+    }
+
+
+    return 0;
+}
+14.guess the game
+#include <stdio.h>  // 1️⃣ Header file
+
+int main() {        // 2️⃣ main function
+    int number = 7; // 3️⃣ correct answer
+    int guess;      // 3️⃣ variable to store user input
+
+    // 4️⃣ do-while loop
+    do {
+        printf("Guess the number (1-10): ");
+        scanf("%d", &guess); // user input
+
+        // 5️⃣ if – else if – else condition
+        if (guess < number) {
+            printf("Too low, try again\n");
+        }
+        else if (guess > number) {
+            printf("Too high, try again\n");
+        }
+        else {
+            printf("You guessed the number! 🎉\n");
+        }
+
+    } while (guess != number); // 6️⃣ loop until correct guess
+
+    return 0; // 7️⃣ end of program
+}
+operators
+15.max or min
+#include <stdio.h>
+#include <string.h>
+#include <math.h>
+#include <stdlib.h>
+
+int main() {
+    int n;
+    scanf("%d", &n);
+    
+    n = abs(n);   
+    
+    int max = 0;
+    int min = 9;
+    
+    
+        if(n == 0) {
+            printf("0 0\n");
+            return 0;
+        }
+    while(n > 0)
+    {
+        int digit = n % 10; 
+        
+        if(digit > max)
+            max = digit;
+        if(digit < min)
+            min = digit;
+        n = n / 10;   
+    }
+    printf("%d\t%d \n", max,min);
+    
+    
+    return 0;
+    }
+16.missing number
+#include <stdio.h>
+#include <string.h>
+#include <math.h>
+#include <stdlib.h>
+int missingNumber(int* nums, int numsSize) {
+    int n = numsSize;
+    int expectedSum = n * (n + 1) / 2;
+    int actualSum = 0;
+
+    for (int i = 0; i < numsSize; i++) {
+        actualSum += nums[i];
+    }
+
+    return expectedSum - actualSum;
+}
+17.pointer sum of number
+#include <stdio.h>
+
+int main() {
+    int a[4]={10,20,30,40};
+    int *p=a;
+    int sum=0;
+    
+    for(i=0;i<=4;i++){
+        sum=sum+ *(p + i);
+    }
+    printf("sum=%d",sum);
+    return 0;
+}
+18.union
+#include <stdio.h>
+
+union Data {
+    int i;
+    float f;
+};
+
+int main() {
+    union Data d;
+
+    d.i = 10;
+    printf("Integer: %d\n", d.i);
+
+    d.f = 5.5;
+    printf("Float: %f\n", d.f);
+
+    printf("Integer after float assign: %d\n", d.i);
+
+    return 0;
+}
+
+string na collection of variable
+19.#include<stdio.h>
+int main(){
+    char str[]="kumar";
+    int i=0;
+    while(str[i] != '\0'){
+        i++;
+    }
+    printf("Length= %d",i);
+}
+
+20.Three Divisors 
+#include <math.h>
+#include <stdbool.h>
+
+bool isPrime(int x) {
+    if (x <= 1) return false;
+    for (int i = 2; i * i <= x; i++) {
+        if (x % i == 0)
+            return false;
+    }
+    return true;
+}
+
+bool isThree(int n) {
+    int root = sqrt(n);
+    if (root * root != n)
+        return false;
+    return isPrime(root);
+}
+21.countDigits
+int countDigits(int n) {
+    int count = 0;
+    while (n > 0) {
+        count++;
+        n = n / 10;
+    }
+    return count;
+}
+22.Strong Number
+#include <stdio.h>
+
+int main() {
+    int T;
+    scanf("%d", &T);
+
+    // Precompute factorials of digits 0–9
+    long long fact[10];
+    fact[0] = 1;
+    for (int i = 1; i <= 9; i++) {
+        fact[i] = fact[i - 1] * i;
+    }
+
+    while (T--) {
+        unsigned long long N, temp;
+        scanf("%llu", &N);
+
+        temp = N;
+        long long sum = 0;
+
+        // Special case for N = 0
+        if (N == 0) {
+            sum = fact[0];
+        } else {
+            while (temp > 0) {
+                int digit = temp % 10;
+                sum += fact[digit];
+                temp /= 10;
+            }
+        }
+
+        if (sum == N)
+            printf("YES\n");
+        else
+            printf("NO\n");
+    }
+
+    return 0;
+}
+23.Water Bottles
+int numWaterBottles(int numBottles, int numExchange) {
+    int totalDrank = numBottles;
+    int empty = numBottles;
+
+    while (empty >= numExchange) {
+        int newBottles = empty / numExchange;
+        totalDrank += newBottles;
+        empty = (empty % numExchange) + newBottles;
+    }
+
+    return totalDrank;
+}
+24.Happy Number
+#include <stdbool.h>
+
+int digitSquareSum(int n) {
+    int sum = 0;
+    while (n > 0) {
+        int digit = n % 10;
+        sum += digit * digit;
+        n /= 10;
+    }
+    return sum;
+}
+
+bool isHappy(int n) {
+    int slow = n;
+    int fast = n;
+
+    do {
+        slow = digitSquareSum(slow);
+        fast = digitSquareSum(digitSquareSum(fast));
+    } while (slow != fast);
+
+    return slow == 1;
+}
+25.Rectangle Pattern
+#include <stdio.h>
+
+int main() {
+    int rows, columns;
+    scanf("%d %d", &rows, &columns);
+
+    for (int i = 1; i <= rows; i++) {
+        for (int j = 1; j <= columns; j++) {
+            printf("*");
+        }
+        printf("\n");
+    }
+
+    return 0;
+}
+26.Right-Angled Triangle Pattern
+#include <stdio.h>
+
+int main() {
+    int n;
+    scanf("%d", &n);
+
+    for (int i = 1; i <= n; i++) {
+        for (int j = 1; j <= i; j++) {
+            printf("*");
+        }
+        printf("\n");
+    }
+
+    return 0;
+}
+27.Alphabet Filled Pyramid
+#include <stdio.h>
+
+int main() {
+    int N;
+    scanf("%d", &N);
+
+    for (int i = 1; i <= N; i++) {
+
+        // Print leading spaces
+        for (int space = 1; space <= N - i; space++) {
+            printf("  ");
+        }
+
+        // Print alphabets
+        char ch = 'A';
+        for (int j = 1; j <= (2 * i - 1); j++) {
+            printf("%c ", ch);
+            ch++;
+        }
+
+        printf("\n");
+    }
+
+    return 0;
+}
+28.Hollow Diamond Pattern
+#include <stdio.h>
+
+int main() {
+    int N;
+    scanf("%d", &N);
+
+    int mid = N / 2;
+
+    // Upper half (including middle)
+    for (int i = 0; i <= mid; i++) {
+        // Leading spaces
+        for (int space = 0; space < mid - i; space++) {
+            printf(" ");
+        }
+
+        // Stars and inner spaces
+        if (i == 0) {
+            printf("*");
+        } else {
+            printf("*");
+            for (int space = 0; space < 2 * i - 1; space++) {
+                printf(" ");
+            }
+            printf("*");
+        }
+        printf("\n");
+    }
+
+    // Lower half
+    for (int i = mid - 1; i >= 0; i--) {
+        // Leading spaces
+        for (int space = 0; space < mid - i; space++) {
+            printf(" ");
+        }
+
+        if (i == 0) {
+            printf("*");
+        } else {
+            printf("*");
+            for (int space = 0; space < 2 * i - 1; space++) {
+                printf(" ");
+            }
+            printf("*");
+        }
+        printf("\n");
+    }
+
+    return 0;
+}
+29.Hollow Diamond 
+#include <stdio.h>
+
+int main() {
+    int N;
+    scanf("%d", &N);
+
+    int mid = N / 2;
+
+    // Upper half
+    for (int i = 0; i <= mid; i++) {
+        // Leading spaces
+        for (int s = 0; s < mid - i; s++)
+            printf(" ");
+
+        if (i == 0) {
+            printf("*");
+        } else {
+            printf("*");
+            for (int s = 0; s < 2 * i - 1; s++)
+                printf(" ");
+            printf("*");
+        }
+        printf("\n");
+    }
+
+    // Lower half
+    for (int i = mid - 1; i >= 0; i--) {
+        // Leading spaces
+        for (int s = 0; s < mid - i; s++)
+            printf(" ");
+
+        if (i == 0) {
+            printf("*");
+        } else {
+            printf("*");
+            for (int s = 0; s < 2 * i - 1; s++)
+                printf(" ");
+            printf("*");
+        }
+        printf("\n");
+    }
+
+    return 0;
+}
+30.X Pattern with Middle Row & Column
+
+#include <stdio.h>
+
+int main() {
+    int N;
+    scanf("%d", &N);
+
+    int mid = N / 2;
+
+    for (int i = 0; i < N; i++) {
+        for (int j = 0; j < N; j++) {
+
+            if (i == j || i + j == N - 1 || i == mid || j == mid)
+                printf("* ");
+            else
+                printf("  ");
+        }
+        printf("\n");
+    }
+
+    return 0;
+}
+31.Binary Alternating Pattern
+#include <stdio.h>
+
+int main() {
+    int N;
+    scanf("%d", &N);
+
+    int start = 1;   // starting digit for the row
+
+    for (int i = N; i >= 1; i--) {
+        int val = start;
+
+        for (int j = 1; j <= i; j++) {
+            printf("%d", val);
+            val = 1 - val;   // alternate between 1 and 0
+        }
+
+        printf("\n");
+        start = 1 - start;   // next row starts with opposite digit
+    }
+
+    return 0;
+}
+32.Inverted Right-Angled Triangle
+#include <stdio.h>
+
+int main() {
+    int n;
+    scanf("%d", &n);
+
+    for (int i = n; i >= 1; i--) {
+        for (int j = 1; j <= i; j++) {
+            printf("*");
+        }
+        printf("\n");
+    }
+
+    return 0;
+}
+33.numberOfCuts
+int numberOfCuts(int n) {
+    if (n == 1)
+        return 0;
+    if (n % 2 == 0)
+        return n / 2;
+    return n;
+}
+33.remove duplcate number
+
+#include <stdio.h>
+
+int main() {
+    int n;
+    scanf("%d", &n);
+
+    int arr[n];
+    for (int i = 0; i < n; i++) {
+        scanf("%d", &arr[i]);
+    }
+
+    for (int i = 0; i < n; i++) {
+        int duplicate = 0;
+
+        for (int j = 0; j < i; j++) {
+            if (arr[i] == arr[j]) {
+                duplicate = 1;
+                break;
+            }
+        }
+
+        if (duplicate == 0) {
+            printf("%d ", arr[i]);
+        }
+    }
+
+    return 0;
+}
+34.HOLLOW SQUARE
+#include <stdio.h>
+
+int main() {
+    int i, j, n;
+
+    scanf("%d", &n);
+
+    for(i = 1; i <= n; i++) {
+        for(j = 1; j <= n; j++) {
+            if(i == 1 || i == n || j == 1 || j == n)
+                printf("* ");
+            else
+                printf("  ");
+        }
+        printf("\n");
+    }
+
+    return 0;
+}
+35.Hollow Right Triangle
+#include <stdio.h>
+
+int main() {
+    int i, j, n;
+    scanf("%d", &n);
+
+    for(i = 1; i <= n; i++) {
+        for(j = 1; j <= i; j++) {
+            if(i == 1 || i == n || j == 1 || i == j)
+                printf("* ");
+            else
+                printf("  ");
+        }
+        printf("\n");
+    }
+    return 0;
+}
+36.MARKS
+#include<stdio.h>
+
+int main()
+{
+    int scores[5];
+    int sum = 0;
+    for(int i = 0; i < 5; i++)
+    {
+        scanf("%d", &scores[i]);
+        sum += scores[i];
+    }
+
+    printf("Total Score = %d", sum);
+    return 0;
+}
+37.array in revers a number
+#include <stdio.h>
+#include <string.h>
+#include <math.h>
+#include <stdlib.h>
+int main()
+{
+    int n;
+    
+    //read the size of the array
+    scanf("%d", &n);
+    int arr[n];
+    // read array of elements
+    for(int i = 0; i < n; i++) {
+        scanf("%d", &arr[i]);
+    }
+    // print in reverse order
+    for( int i = n - 1;i >= 0; i--)
+    {
+        printf("%d ",arr[i]);
+    }
+    return 0;
+}
+38.moveZeros
+void moveZeros(int* nums; int numsSize)
+{
+int j = 0;
+for(  int i = 0; i < numsSize; i++)
+    {
+        if(nums[i] != 0)
+            {
+            int temp = nums[i];
+            nums[i] = nums[j];
+            num[j] = temp;
+            j++;
+            }
+    }
+}
+39.pointer
+#include <stdio.h>
+
+int main() {
+    int a[4]={10,20,30,40};
+    int *p=a;
+    int sum=0;
+    
+    for(i=0;i<=4;i++){
+        sum=sum+ *(p + i);
+    }
+    printf("sum=%d",sum);
+    return 0;
+}
+40.lenth of string
+#include<stdio.h>
+int main(){
+    char str[]="kumar";
+    int i=0;
+    while(str[i] != '\0'){
+        i++;
+    }
+    printf("Length= %d",i);
+}
+
+
+
